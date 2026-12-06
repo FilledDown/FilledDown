@@ -63,7 +63,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Fourqua&label=Profile%20Views&color=38BDF8&style=flat"/>
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:0f172a&height=120&section=footer"/>
-</p>
