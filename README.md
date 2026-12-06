@@ -4,7 +4,7 @@
 ## About Me
 
 - 🎮 I'm an aspiring **Game Developer** / **AI Engineer**
-- 💻 I want to major in **Computer Science (AI)** or **Computer Engineering**
+- 💻 I want to major in **Computer Science** or **Computer Engineering**
 - 🏔 Based in **Denver, CO**
 - I'm currently building `Debrief`
 
