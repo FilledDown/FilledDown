@@ -1,14 +1,6 @@
 <h1 align="center">Rayan Soufiani</h1>
 <h3 align="center">Denver, Colorado</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=+Developer;+Computer+Science;+Creating+Systems;+Startup;+other+stuff+ig+idrk+%2B+Code+%3D+Balance">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:38BDF8&height=120&section=header"/>
-</p>
-
 ## About Me
 
 - 🎮 I'm an aspiring **Game Developer** / **AI Engineer**
