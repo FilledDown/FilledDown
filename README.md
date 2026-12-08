@@ -55,7 +55,7 @@
   <a href="https://discord.com/users/787631941775392779">
     <img src="https://img.shields.io/badge/Discord-38BDF8?style=for-the-badge&logo=discord&logoColor=white"/>
   </a>
-  <a href="https://youtube.com/@Fourqua">
+  <a href="https://www.youtube.com/@rayansoufianithings">
     <img src="https://img.shields.io/badge/YouTube-38BDF8?style=for-the-badge&logo=youtube&logoColor=white"/>
   </a>
 </p>
