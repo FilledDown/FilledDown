@@ -52,6 +52,9 @@
 ## Contact Me
 
 <p align="center">
+  <a href="https://rayan-soufiani.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
   <a href="https://discord.com/users/787631941775392779">
     <img src="https://img.shields.io/badge/Discord-38BDF8?style=for-the-badge&logo=discord&logoColor=white"/>
   </a>
