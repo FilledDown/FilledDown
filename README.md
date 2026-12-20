@@ -6,7 +6,6 @@
 - 🎮 I'm an aspiring **Game Developer**
 - 💻 I want to major in **Computer Science**
 - 🏔 Based in **Denver, CO**
-- 🧑‍💻 I'm currently building `Rewinders`
 
 ## Languages, Frameworks, and Libraries I Know
 
