@@ -41,7 +41,7 @@
 <img src="https://cdn.simpleicons.org/roblox/ffffff" height="50" title="Roblox Studio" style="background:#1e1e2e;border-radius:10px;padding:6px"/>&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=discord" height="50" title="Discord"/>
 </p>
-s
+
  <p align="center"> <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FilledDown&theme=tokyonight"/> </p>
   <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FilledDown&theme=tokyonight"/>
